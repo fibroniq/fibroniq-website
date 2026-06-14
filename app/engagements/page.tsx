@@ -40,16 +40,16 @@ const engagements = [
 export default function EngagementsPage() {
   return (
     <>
-      <section className="bg-brand-navy pt-32 pb-20">
+      <section className="bg-brand-navy pt-24 sm:pt-32 pb-14 sm:pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="text-brand-cyan text-sm font-semibold tracking-widest uppercase mb-4">
+          <p className="text-brand-cyan text-xs sm:text-sm font-semibold tracking-widest uppercase mb-4">
             Nos engagements
           </p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 max-w-2xl">
+          <h1 className="title-hero text-white mb-5 sm:mb-6 max-w-2xl">
             Des engagements concrets,{" "}
             <span className="text-brand-cyan">pas des promesses.</span>
           </h1>
-          <p className="text-blue-200 text-lg max-w-2xl leading-relaxed">
+          <p className="text-blue-200 text-body max-w-2xl leading-relaxed">
             Qualité, sécurité, délais, optimisation et responsabilité
             environnementale : voilà ce qui guide chaque décision et chaque
             chantier FIBRONIQ.

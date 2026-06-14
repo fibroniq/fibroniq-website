@@ -65,16 +65,16 @@ const steps = [
 export default function MethodologiePage() {
   return (
     <>
-      <section className="bg-brand-navy pt-32 pb-20">
+      <section className="bg-brand-navy pt-24 sm:pt-32 pb-14 sm:pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="text-brand-cyan text-sm font-semibold tracking-widest uppercase mb-4">
+          <p className="text-brand-cyan text-xs sm:text-sm font-semibold tracking-widest uppercase mb-4">
             Notre méthode
           </p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 max-w-2xl">
+          <h1 className="title-hero text-white mb-5 sm:mb-6 max-w-2xl">
             Un projet bien piloté commence{" "}
             <span className="text-brand-cyan">par une méthode solide.</span>
           </h1>
-          <p className="text-blue-200 text-lg max-w-2xl leading-relaxed">
+          <p className="text-blue-200 text-body max-w-2xl leading-relaxed">
             Approche globale, structurée et orientée résultat : FIBRONIQ transforme
             vos ambitions en réalisations maîtrisées, étape après étape.
           </p>
@@ -92,16 +92,16 @@ export default function MethodologiePage() {
             {steps.map((step, i) => (
               <div
                 key={step.num}
-                className="flex gap-6 bg-surface border border-surface-border rounded-sm p-6 hover:border-brand-cyan hover:shadow-sm transition-all group"
+                className="flex gap-4 sm:gap-6 bg-surface border border-surface-border rounded-sm p-4 sm:p-6 hover:border-brand-cyan hover:shadow-sm transition-all group"
               >
                 <div className="flex-shrink-0">
-                  <span className="text-4xl font-black text-brand-cyan/30 group-hover:text-brand-cyan/50 transition-colors">
+                  <span className="text-3xl sm:text-4xl font-black text-brand-cyan/30 group-hover:text-brand-cyan/50 transition-colors">
                     {step.num}
                   </span>
                 </div>
                 <div>
-                  <h3 className="font-bold text-brand-navy text-lg mb-2">{step.title}</h3>
-                  <p className="text-text-secondary leading-relaxed">{step.desc}</p>
+                  <h3 className="font-bold text-brand-navy text-base sm:text-lg mb-1.5 sm:mb-2">{step.title}</h3>
+                  <p className="text-sm sm:text-base text-text-secondary leading-relaxed">{step.desc}</p>
                 </div>
               </div>
             ))}

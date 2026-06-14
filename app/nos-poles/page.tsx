@@ -12,16 +12,16 @@ export const metadata: Metadata = {
 export default function NosPolesPage() {
   return (
     <>
-      <section className="bg-brand-navy pt-32 pb-20">
+      <section className="bg-brand-navy pt-24 sm:pt-32 pb-14 sm:pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="text-brand-cyan text-sm font-semibold tracking-widest uppercase mb-4">
+          <p className="text-brand-cyan text-xs sm:text-sm font-semibold tracking-widest uppercase mb-4">
             Notre organisation
           </p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 max-w-2xl">
+          <h1 className="title-hero text-white mb-5 sm:mb-6 max-w-2xl">
             Deux pôles complémentaires.{" "}
             <span className="text-brand-cyan">Aucune interface oubliée.</span>
           </h1>
-          <p className="text-blue-200 text-lg max-w-2xl leading-relaxed">
+          <p className="text-blue-200 text-body max-w-2xl leading-relaxed">
             FIBRONIQ réunit le Contracting et les Technical Solutions pour couvrir
             l'intégralité du cycle projet — et vous éviter les zones grises entre
             construction et technique.
@@ -39,10 +39,10 @@ export default function NosPolesPage() {
             />
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-brand-navy rounded-sm p-10 hover:shadow-xl transition-shadow">
-              <Building2 size={40} className="text-brand-cyan mb-6" />
-              <h2 className="text-2xl font-bold text-white mb-3">FIBRONIQ Contracting</h2>
+          <div className="grid md:grid-cols-2 gap-6 sm:gap-8">
+            <div className="bg-brand-navy rounded-sm p-6 sm:p-8 lg:p-10 hover:shadow-xl transition-shadow">
+              <Building2 size={36} className="text-brand-cyan mb-5 sm:mb-6" />
+              <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">FIBRONIQ Contracting</h2>
               <p className="text-brand-cyan text-sm font-semibold mb-4">
                 Construire avec précision, livrer avec excellence.
               </p>
@@ -67,9 +67,9 @@ export default function NosPolesPage() {
               </Link>
             </div>
 
-            <div className="bg-brand-navy border-2 border-brand-cyan rounded-sm p-10 hover:shadow-xl transition-shadow">
-              <Zap size={40} className="text-brand-cyan mb-6" />
-              <h2 className="text-2xl font-bold text-white mb-3">FIBRONIQ Technical Solutions</h2>
+            <div className="bg-brand-navy border-2 border-brand-cyan rounded-sm p-6 sm:p-8 lg:p-10 hover:shadow-xl transition-shadow">
+              <Zap size={36} className="text-brand-cyan mb-5 sm:mb-6" />
+              <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">FIBRONIQ Technical Solutions</h2>
               <p className="text-brand-cyan text-sm font-semibold mb-4">
                 L'ingénierie technique au service de la performance.
               </p>

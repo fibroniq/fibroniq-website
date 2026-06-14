@@ -11,16 +11,16 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <>
-      <section className="bg-brand-navy pt-32 pb-20">
+      <section className="bg-brand-navy pt-24 sm:pt-32 pb-14 sm:pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="text-brand-cyan text-sm font-semibold tracking-widest uppercase mb-4">
+          <p className="text-brand-cyan text-xs sm:text-sm font-semibold tracking-widest uppercase mb-4">
             Contact
           </p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 max-w-2xl">
+          <h1 className="title-hero text-white mb-5 sm:mb-6 max-w-2xl">
             Parlons de{" "}
             <span className="text-brand-cyan">votre projet.</span>
           </h1>
-          <p className="text-blue-200 text-lg max-w-2xl leading-relaxed">
+          <p className="text-blue-200 text-body max-w-2xl leading-relaxed">
             Un projet de construction, d'infrastructure, d'intégration technique ou
             de maintenance ? Décrivez-nous votre besoin : notre équipe vous répond
             rapidement avec des éléments concrets.

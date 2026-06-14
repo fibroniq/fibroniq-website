@@ -53,16 +53,16 @@ const commitments = [
 export default function ContractingPage() {
   return (
     <>
-      <section className="bg-brand-navy pt-32 pb-20">
+      <section className="bg-brand-navy pt-24 sm:pt-32 pb-14 sm:pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="text-brand-cyan text-sm font-semibold tracking-widest uppercase mb-4">
+          <p className="text-brand-cyan text-xs sm:text-sm font-semibold tracking-widest uppercase mb-4">
             FIBRONIQ Contracting
           </p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 max-w-2xl">
+          <h1 className="title-hero text-white mb-5 sm:mb-6 max-w-2xl">
             Construire avec précision,{" "}
             <span className="text-brand-cyan">livrer avec excellence.</span>
           </h1>
-          <p className="text-blue-200 text-lg max-w-2xl leading-relaxed">
+          <p className="text-blue-200 text-body max-w-2xl leading-relaxed">
             Le pôle Contracting incarne l'excellence opérationnelle de FIBRONIQ :
             bâtiment, génie civil, travaux préparatoires, infrastructures et
             finitions haut de gamme.
