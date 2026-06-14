@@ -67,16 +67,19 @@ export default function Header() {
                     {link.label}
                     <ChevronDown size={13} className="transition-transform group-hover:rotate-180" />
                   </button>
-                  <div className="absolute top-full left-0 mt-1 w-60 bg-white shadow-xl border border-surface-border rounded-sm overflow-hidden opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 pointer-events-none group-hover:pointer-events-auto">
-                    {link.children.map((child) => (
-                      <Link
-                        key={child.href}
-                        href={child.href}
-                        className="flex items-center px-4 py-3.5 text-sm text-text-primary hover:bg-surface-muted hover:text-brand-navy font-medium transition-colors border-b border-surface-border last:border-0 min-h-[44px]"
-                      >
-                        {child.label}
-                      </Link>
-                    ))}
+                  {/* pt-2 creates an invisible bridge so the mouse doesn't leave the group when crossing the gap */}
+                  <div className="absolute top-full left-0 pt-2 w-60 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150 pointer-events-none group-hover:pointer-events-auto">
+                    <div className="bg-white shadow-xl border border-surface-border rounded-sm overflow-hidden">
+                      {link.children.map((child) => (
+                        <Link
+                          key={child.href}
+                          href={child.href}
+                          className="flex items-center px-4 py-3.5 text-sm text-text-primary hover:bg-surface-muted hover:text-brand-navy font-medium transition-colors border-b border-surface-border last:border-0 min-h-[44px]"
+                        >
+                          {child.label}
+                        </Link>
+                      ))}
+                    </div>
                   </div>
                 </div>
               ) : (
