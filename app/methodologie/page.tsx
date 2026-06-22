@@ -89,7 +89,7 @@ export default function MethodologiePage() {
             centered
           />
           <div className="mt-12 space-y-4">
-            {steps.map((step, i) => (
+            {steps.map((step) => (
               <div
                 key={step.num}
                 className="flex gap-4 sm:gap-6 bg-surface border border-surface-border rounded-sm p-4 sm:p-6 hover:border-brand-cyan hover:shadow-sm transition-all group"

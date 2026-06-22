@@ -7,7 +7,6 @@ import {
   Zap,
   Shield,
   Leaf,
-  Users,
   TrendingUp,
   Award,
   ChevronRight,
